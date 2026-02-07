@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    padding: 25px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e2e8f0;
+}
+
+.form-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-box input[type="text"] {
+    flex: 2;
+    padding: 10px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 5px;
+}
+
+.form-box input[type="date"] {
+    flex: 1;
+    padding: 10px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 5px;
+}
+
+.form-box button {
+    padding: 10px 20px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.filter-box select {
+    padding: 8px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 5px;
+}
+
+.filter-box button {
+    padding: 8px 15px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 10px;
+    text-align: left;
+    color: #94a3b8;
+    border-bottom: 1px solid #334155;
+}
+
+td {
+    padding: 10px;
+    text-align: left;
+    color: #e2e8f0;
+    border-bottom: 1px solid #334155;
+}
+
+.status-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.status-selesai {
+    background-color: #22c55e;
+    color: white;
+}
+
+.status-belum {
+    background-color: #f97316;
+    color: white;
+}
+
+.delete-btn {
+    padding: 5px 10px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.task-selesai {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #94a3b8;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}

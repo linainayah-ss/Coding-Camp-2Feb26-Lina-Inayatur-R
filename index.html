@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        
+        <div class="form-box">
+            <input type="text" id="taskInput" placeholder="Tulis tugas baru...">
+            <input type="date" id="dateInput">
+            <button id="addBtn">+</button>
+        </div>
+        
+        <div class="filter-box">
+            <select id="filterSelect">
+                <option value="semua">Semua</option>
+                <option value="selesai">Selesai</option>
+                <option value="belum">Belum Selesai</option>
+            </select>
+            <button id="deleteAllBtn">Hapus Semua</button>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Tugas</th>
+                    <th>Tanggal</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="taskList">
+            </tbody>
+        </table>
+        
+        <p id="emptyMessage">Tidak ada tugas</p>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
